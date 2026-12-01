@@ -91,9 +91,10 @@ A custom business solution designed to streamline appointment management, custom
 
 **Technologies:** React, TypeScript, Vite, PostgreSQL, Neon, Stripe, Resend, Vercel
 
-[View Live Website](https://www.inlovenailz.com/)
+[![Live Website](https://img.shields.io/badge/Live_Website-FFBCCD?style=for-the-badge&logo=googlechrome&logoColor=black)](https://www.inlovenailz.com/)
+[![Technical Case Study](https://img.shields.io/badge/Technical_Case_Study-C4B5FD?style=for-the-badge&logo=github&logoColor=black)](https://github.com/TashyraA/InLoveNailz-Showcase)
 
-*Production source code is private to protect client information and proprietary business functionality.*
+*Production source code remains private to protect client information and proprietary business functionality. The public technical case study documents the system architecture, development process, features, and integrations.*
 
 ---
 
@@ -115,7 +116,8 @@ A responsive professional portfolio showcasing my technical skills, development 
 
 **Technologies:** React, JavaScript, CSS, Vite, Framer Motion
 
-[View Live Portfolio](https://tashyrasportfolio.com/) | [View Source Code](https://github.com/TashyraA/Final-Portfolio)
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-F2B5FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://tashyrasportfolio.com/)
+[![Source Code](https://img.shields.io/badge/Source_Code-8AD7FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/TashyraA/Final-Portfolio)
 
 ---
 
